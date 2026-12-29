@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monofur Studio — On Edgy’s Lab</title>
+<meta name="description" content="Try Monofur Studio, a variable monospaced typeface. Edit text, compare weights and test programming ligatures.">
+<link rel="stylesheet" href="./studio.css">
+<link rel="stylesheet" href="./lab.css">
+<header><a href="https://onedgy.com/lab/">← ON EDGY’S LAB</a><button id="theme" type="button">Dark mode</button></header>
+<main>
+<div class="title"><h1>Monofur Studio</h1><b>3.004 BETA</b></div>
+<p>A rounded monospace for code and writing. An unofficial adaptation of Tobias B. Köhler’s <a href="https://www.dafont.com/monofur.font">Monofur</a>.</p>
+<div class="actions"><a class="download" href="https://github.com/lostbean/monofur-studio/releases/download/v3.004-beta/Monofur-Studio-3.004-Beta.zip">Download fonts ↓</a><a href="https://github.com/lostbean/monofur-studio">GitHub ↗</a></div>
+<div class="controls">
+<label>Weight <input id="weight" type="range" min="200" max="700" value="350"><output for="weight" id="w"></output></label>
+<label>Size <input id="size" type="range" min="11" max="80" value="28"><output for="size" id="z"></output></label>
+<label><input id="italic" type="checkbox">Italic</label>
+<label><input id="lig" type="checkbox" checked>Code ligatures</label>
+<label><input id="zero" type="checkbox">Slashed zero</label>
+</div>
+<div class="bar"><strong>EDIT THE SAMPLE</strong><button id="reset">Reset sample</button></div>
+<textarea id="sample" aria-label="Editable font sample" spellcheck="false" autocapitalize="off" autocomplete="off">• São João · Łódź · București · Αθήνα · Київ
+◦ Sphinx of black quartz, judge my vow.
+
+data |> filter(x => x.price &lt;= 12.50)
+0O  1Il  |>  ===  !=  ->  =>  &lt;=  >=</textarea>
+<div class="bar"><strong>WEIGHT SCALE</strong><small>UPRIGHT / ITALIC</small></div>
+<div id="scale"></div>
+</main>
+<footer>Original Monofur © 2000 Tobias B. Köhler. <a href="./monof_tt.txt">Original distribution notice</a>. The notice does not explicitly address modified fonts.</footer>
+<script src="./lab.js"></script>
+</html>

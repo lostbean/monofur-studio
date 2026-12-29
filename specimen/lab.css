@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{--paper:#f5efdf;--ink:#211e17;--accent:#b12c21;--line:#c5bda9;background:var(--paper);color:var(--ink);margin:0 auto;width:min(91%,1080px);font:16px/1.5 system-ui,sans-serif}
+body.dark{--paper:#141310;--ink:#f4efe3;--accent:#eda756;--line:#504a3c}
+a,button{color:inherit;text-underline-offset:4px}
+button{font:inherit;cursor:pointer;background:none;border:1px solid var(--line);padding:6px 12px;border-radius:3px}
+button:hover,a:hover{color:var(--accent)}
+header,.bar,.actions,.controls,.title,label{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header,.bar{justify-content:space-between;color:var(--accent);font:600 13px/1.5 ui-monospace,monospace;letter-spacing:.06em}
+header{padding:22px 0;border-bottom:2px solid var(--ink)}
+header a{text-decoration:none}
+.title{margin-top:36px;gap:12px}
+h1,textarea,.row{font-family:"Monofur Studio",monospace;font-synthesis:none}
+h1{margin:0;font-size:clamp(32px,10vw,94px);font-weight:350;line-height:1.15;letter-spacing:-.045em}
+b{background:var(--accent);color:var(--paper);font:600 12px monospace;padding:4px 9px}
+.actions{margin:22px 0 32px;font-weight:600}
+.download{background:var(--ink);color:var(--paper);text-decoration:none;padding:10px 18px;border-radius:3px}
+.download:hover{background:var(--accent);color:var(--paper)}
+.controls{border-block:1px solid var(--ink);padding:20px 0;gap:16px 28px;font-size:15px;accent-color:var(--accent)}
+label{gap:7px;cursor:pointer}
+input[type=checkbox]{width:17px;height:17px;margin:0}
+output{font:14px monospace;min-width:4ch}
+.bar{margin:24px 0 12px}
+textarea{width:100%;padding:14px 0;background:none;color:inherit;resize:vertical;border:0;line-height:1.4;min-height:200px;display:block}
+.row{border-top:1px solid var(--line);font-size:clamp(19px,4vw,40px);display:flex;align-items:center;gap:3vw;padding:12px 0}
+.row span{font:14px monospace;color:var(--accent)}
+footer{border-top:2px solid var(--ink);padding:24px 0 40px;font-size:14px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:520px){.controls label:nth-child(-n+2){width:100%;justify-content:space-between}input[type=range]{flex:1;min-width:60px}.controls{gap:14px}.row{flex-wrap:wrap}.row i{margin-left:auto}header{font-size:12px}}
