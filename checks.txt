@@ -1,0 +1,108 @@
+HarfBuzz shaping (all seven operators verified at 1200 units per character), fontTools coverage and FreeType raster smoke tests at 11–18 px
+kit/Desktop/MonofurStudio-Bold.ttf 802 OK
+kit/Desktop/MonofurStudio-BoldItalic.ttf 799 OK
+kit/Desktop/MonofurStudio-ExtraLight.ttf 802 OK
+kit/Desktop/MonofurStudio-ExtraLightItalic.ttf 799 OK
+kit/Desktop/MonofurStudio-Italic.ttf 799 OK
+kit/Desktop/MonofurStudio-Light.ttf 802 OK
+kit/Desktop/MonofurStudio-LightItalic.ttf 799 OK
+kit/Desktop/MonofurStudio-Medium.ttf 802 OK
+kit/Desktop/MonofurStudio-MediumItalic.ttf 799 OK
+kit/Desktop/MonofurStudio-Regular.ttf 802 OK
+kit/Desktop/MonofurStudio-SemiBold.ttf 802 OK
+kit/Desktop/MonofurStudio-SemiBoldItalic.ttf 799 OK
+kit/Variable/MonofurStudio-Italic-VF.ttf 799 OK
+kit/Variable/MonofurStudio-Upright-VF.ttf 802 OK
+kit/Web/MonofurStudio-Bold.woff2 802 OK
+kit/Web/MonofurStudio-BoldItalic.woff2 799 OK
+kit/Web/MonofurStudio-ExtraLight.woff2 802 OK
+kit/Web/MonofurStudio-ExtraLightItalic.woff2 799 OK
+kit/Web/MonofurStudio-Italic-VF.woff2 799 OK
+kit/Web/MonofurStudio-Italic.woff2 799 OK
+kit/Web/MonofurStudio-Light.woff2 802 OK
+kit/Web/MonofurStudio-LightItalic.woff2 799 OK
+kit/Web/MonofurStudio-Medium.woff2 802 OK
+kit/Web/MonofurStudio-MediumItalic.woff2 799 OK
+kit/Web/MonofurStudio-Regular.woff2 802 OK
+kit/Web/MonofurStudio-SemiBold.woff2 802 OK
+kit/Web/MonofurStudio-SemiBoldItalic.woff2 799 OK
+kit/Web/MonofurStudio-Upright-VF.woff2 802 OK
+Both variable TTFs passed FontBakery interpolation checks. All 28 fonts are flagged fixed-pitch. Æ Ǽ К Ќ passed the 501-weight width and ink-area sweep in variable TTF and WOFF2.
+FontBakery universal offline / Desktop
+Start ... running 1392 individual check executions.
+MonofurStudio-Bold.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-BoldItalic.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-ExtraLight.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-ExtraLightItalic.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-Italic.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-Light.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-LightItalic.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-Medium.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-MediumItalic.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-Regular.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-SemiBold.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-SemiBoldItalic.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-Bold.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-BoldItalic.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-ExtraLight.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-ExtraLightItalic.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-Italic.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-Light.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-LightItalic.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-Medium.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-MediumItalic.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-Regular.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-SemiBold.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-SemiBoldItalic.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-Bold.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-BoldItalic.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-ExtraLight.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-ExtraLightItalic.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-Italic.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-Light.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-LightItalic.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-Medium.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-MediumItalic.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-Regular.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-SemiBold.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-SemiBoldItalic.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-Bold.ttf: contour_count: WARN [contour-count]
+MonofurStudio-BoldItalic.ttf: contour_count: WARN [contour-count]
+MonofurStudio-ExtraLight.ttf: contour_count: WARN [contour-count]
+MonofurStudio-ExtraLightItalic.ttf: contour_count: WARN [contour-count]
+MonofurStudio-Italic.ttf: contour_count: WARN [contour-count]
+MonofurStudio-Light.ttf: contour_count: WARN [contour-count]
+MonofurStudio-LightItalic.ttf: contour_count: WARN [contour-count]
+MonofurStudio-Medium.ttf: contour_count: WARN [contour-count]
+MonofurStudio-MediumItalic.ttf: contour_count: WARN [contour-count]
+MonofurStudio-Regular.ttf: contour_count: WARN [contour-count]
+MonofurStudio-SemiBold.ttf: contour_count: WARN [contour-count]
+MonofurStudio-SemiBoldItalic.ttf: contour_count: WARN [contour-count]
+MonofurStudio-Bold.ttf: soft_hyphen: WARN [softhyphen]
+MonofurStudio-BoldItalic.ttf: soft_hyphen: WARN [softhyphen]
+MonofurStudio-ExtraLight.ttf: soft_hyphen: WARN [softhyphen]
+MonofurStudio-ExtraLightItalic.ttf: soft_hyphen: WARN [softhyphen]
+MonofurStudio-Italic.ttf: soft_hyphen: WARN [softhyphen]
+MonofurStudio-Light.ttf: soft_hyphen: WARN [softhyphen]
+MonofurStudio-LightItalic.ttf: soft_hyphen: WARN [softhyphen]
+MonofurStudio-Medium.ttf: soft_hyphen: WARN [softhyphen]
+MonofurStudio-MediumItalic.ttf: soft_hyphen: WARN [softhyphen]
+MonofurStudio-Regular.ttf: soft_hyphen: WARN [softhyphen]
+MonofurStudio-SemiBold.ttf: soft_hyphen: WARN [softhyphen]
+MonofurStudio-SemiBoldItalic.ttf: soft_hyphen: WARN [softhyphen]
+
+ ERROR: 0 FATAL: 0 FAIL: 0 WARN: 60 INFO: 36 SKIP: 428 PASS: 868
+FontBakery universal offline / Variable
+Start ... running 242 individual check executions.
+MonofurStudio-Italic-VF.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-Upright-VF.ttf: opentype/monospace: WARN [bad-numberOfHMetrics]
+MonofurStudio-Italic-VF.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-Upright-VF.ttf: opentype/unitsperem: WARN [suboptimal]
+MonofurStudio-Italic-VF.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-Upright-VF.ttf: alt_caron: WARN [None, decomposed-outline]
+MonofurStudio-Italic-VF.ttf: mandatory_avar_table: WARN [missing-avar]
+MonofurStudio-Upright-VF.ttf: mandatory_avar_table: WARN [missing-avar]
+MonofurStudio-Italic-VF.ttf: soft_hyphen: WARN [softhyphen]
+MonofurStudio-Upright-VF.ttf: soft_hyphen: WARN [softhyphen]
+
+ ERROR: 0 FATAL: 0 FAIL: 0 WARN: 10 INFO: 6 SKIP: 41 PASS: 185

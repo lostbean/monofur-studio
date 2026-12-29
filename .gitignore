@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+masters/
+kit/
+monof55.ttf
+monof56.ttf
+.DS_Store
